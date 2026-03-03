@@ -1,0 +1,112 @@
+{
+  "projectType": "saas",
+  "projectName": "Accountability",
+  "projectDescription": "Multi-company, multi-currency accounting application built on US GAAP principles with Effect TypeScript",
+  "theme": "linden",
+  "primaryColor": "#2563eb",
+  "lightColor": "#3b82f6",
+  "darkColor": "#1e40af",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation",
+              "architecture"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/organizations",
+              "concepts/companies",
+              "concepts/chart-of-accounts",
+              "concepts/journal-entries",
+              "concepts/fiscal-periods"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/multi-currency",
+              "features/consolidation",
+              "features/financial-reports",
+              "features/audit-log",
+              "features/authentication",
+              "features/authorization"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/effect-guide",
+              "guides/frontend-guide",
+              "guides/testing-guide",
+              "guides/api-guide"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/environment-setup",
+              "deployment/database-setup",
+              "deployment/production"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Core Modules",
+            "pages": [
+              "api/authentication",
+              "api/authorization",
+              "api/organizations",
+              "api/companies",
+              "api/accounts",
+              "api/journal-entries",
+              "api/fiscal-periods",
+              "api/currencies",
+              "api/consolidation",
+              "api/reports",
+              "api/audit"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Multi-company hierarchical organization structure",
+    "Multi-currency support with ASC 830 compliance",
+    "Consolidated financial statements per ASC 810",
+    "Complete double-entry bookkeeping system",
+    "Financial reports (Balance Sheet, P&L, Cash Flow, Equity)",
+    "Role-based access control with policies",
+    "Comprehensive audit logging",
+    "Effect-based type-safe backend architecture"
+  ],
+  "publicApiSurface": [
+    "AuthService - Authentication and session management",
+    "AuthorizationService - Permission and policy engine",
+    "OrganizationService - Organization management",
+    "CompanyService - Company CRUD operations",
+    "AccountService - Chart of accounts management",
+    "JournalEntryService - Transaction recording",
+    "FiscalPeriodService - Fiscal year/period management",
+    "CurrencyService - Currency and exchange rates",
+    "ConsolidationService - Multi-company consolidation",
+    "BalanceSheetService - Balance sheet generation",
+    "IncomeStatementService - P&L generation",
+    "CashFlowStatementService - Cash flow statements",
+    "EquityStatementService - Statement of changes in equity",
+    "AuditLogService - Audit trail tracking"
+  ]
+}
